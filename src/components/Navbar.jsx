@@ -66,7 +66,7 @@ return (
                 {navItems.map((item) => (
                     <a
                         key={item.name}
-                        href={item.href}
+                        href={item.link}
                         onClick={() => handleNavClick(item.name)}
                         className="relative"
                     >
@@ -173,8 +173,8 @@ return (
                         <span
                         className={`font-medium ${
                         activeSection === item.name.toLowerCase()
-                        ? 'colors.textActive'
-                        : 'colors.textSecondary'}`}>
+                        ? colors.textActive
+                        : colors.textSecondary}`}>
                         {item.name}
                         </span>
                         </motion.div>
@@ -194,10 +194,6 @@ return (
     </motion.nav>
   </div>
 );
-
-  return (
-    <div>Navbar</div>
-  )
 }
 
 export default Navbar
