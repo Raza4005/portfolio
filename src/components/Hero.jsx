@@ -1,4 +1,3 @@
-// import React from "react";
 import { Download, Mail } from "lucide-react";
 import insta from "../assets/insta.png";
 import youtube from "../assets/youtube.png";
