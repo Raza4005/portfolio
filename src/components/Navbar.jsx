@@ -7,7 +7,7 @@ import { Menu, X } from 'lucide-react';
 
 const Navbar = ({darkMode, toggleDarkMode}) => {
     const [activeSection, setActiveSection] = useState('home');
-    const [isMenuOpen, setIsMenuOpen] = useState('true');
+    const [isMenuOpen, setIsMenuOpen] = useState(false);
     const navItems = [
         { name: 'Home', link: '#home'},
         { name: 'About', link: '#about'},
@@ -55,9 +55,9 @@ return (
             <motion.a
             href='/'
             whileHover={{ scale: 1.05 }}
-            className={'flex-item-center space-y-2'}>
+            className={'flex item-center space-y-2'}>
                 <span
-                className={'text-xl font-bold ${colors.textPrimary}'}>
+                className={`text-xl font-bold ${colors.textPrimary}`}>
                     portfolio<span  className='text-orange-500'>.</span>
                 </span>
             </motion.a>
@@ -109,7 +109,6 @@ return (
            <Moon className="w-5 h-5 text-gray-700" />
 )}
 </motion.button>
-{/* Button */}
 <motion.a
   href="#contact"
   whileHover={{ scale: 1.05 }}
@@ -118,7 +117,6 @@ return (
     Hire Me
 </motion.a>
         </div>
-        {/* Mobile menu button */}
         <div className="flex lg:hidden items-center p-4 px-2">
             <motion.button
             whileTap={{scale: 0.9}}
@@ -126,8 +124,6 @@ return (
             className={`p-2 rounded-lg ${darkMode 
             ? 'bg-gray-700' 
             : 'bg-gray-200'}`}>
-
-
                 {isMenuOpen ? (
                 <X className={`w-5 h-5 ${darkMode 
                     ? 'text-white' 
