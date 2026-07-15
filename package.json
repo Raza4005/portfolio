@@ -1,9 +1,12 @@
 {
+  "homepage": "https://Raza4005.github.io/portfolio",
   "name": "portfolio",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
     "dev": "vite",
     "build": "vite build",
     "lint": "oxlint",
@@ -13,6 +16,7 @@
     "@tailwindcss/vite": "^4.3.2",
     "aos": "^2.3.4",
     "framer-motion": "^12.42.2",
+    "gh-pages": "^6.3.0",
     "lucide-react": "^1.23.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
